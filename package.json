@@ -2,7 +2,7 @@
   "author": "Alex Kahn",
   "description": "Typed standing automations (\"if X do Y\") for AI-agent products — a closed trigger/action vocabulary drives the validator, LLM tool schemas, and a capped, cooldown-guarded firing engine, so the agent itself can author rules without hallucinating behavior.",
   "devDependencies": {
-    "@absolutejs/changelog": "^0.6.0",
+    "@absolutejs/changelog": "^0.9.1",
     "@types/bun": "latest",
     "prettier": "3.5.3",
     "typescript": "5.8.3"
@@ -38,7 +38,7 @@
     "prepublishOnly": "bun run check:package"
   },
   "types": "./dist/src/index.d.ts",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "absolutejs": {
     "manifestContract": 2
   },
@@ -56,7 +56,7 @@
     "./manifest.json": "./dist/manifest.json"
   },
   "dependencies": {
-    "@absolutejs/manifest": "^0.9.0",
-    "@sinclair/typebox": "^0.34.0"
+    "@absolutejs/manifest": "^0.10.0",
+    "typebox": "^1.4.8"
   }
 }
