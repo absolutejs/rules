@@ -16,6 +16,7 @@
 export {
   createRuleEngine,
   type RuleEngine,
+  type RuleEngineErrorContext,
   type RuleExecuteOptions,
   type RuleFireEvent,
   type RuleFirePolicy,
