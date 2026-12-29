@@ -5,6 +5,16 @@
 		{
 			"changes": [
 				{
+					"kind": "added",
+					"summary": "Ship offline rules diagnostics through the ./diagnostics export for Doctor 0.147.0 and later."
+				}
+			],
+			"date": "2026-12-29",
+			"version": "0.2.1"
+		},
+		{
+			"changes": [
+				{
 					"kind": "fixed",
 					"summary": "A firing the ledger refused was swallowed after its action had already run, so cooldowns and daily caps never saw it and the next occurrence repeated the action. The engine now keeps such firings, counts them for cooldowns and caps in this process, and writes them at the start of the next fire. Action errors were swallowed as skipped:error; they now reach a new onError(error, { stage, ruleId, action }) hook.",
 					"symbols": [
